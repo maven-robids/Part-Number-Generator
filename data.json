@@ -1,0 +1,33 @@
+{
+  "partOrder": ["category", "material", "familyUnit"],
+
+  "categories": [
+    { "id": "standard", "label": "Standard", "description": "", "code": "" },
+    { "id": "custom", "label": "Custom", "description": "Custom", "code": "WM" },
+    { "id": "hardware", "label": "Hardware", "description": "Hardware", "code": "HA" }
+  ],
+
+  "specs": [
+    {
+      "id": "material",
+      "label": "Material",
+      "options": [
+        { "label": "Aluminum 0.100", "code": "A", "description": "Aluminum" },
+        { "label": "Aluminum 3/16\"", "code": "A", "description": "3/16\" Aluminum" },
+        { "label": "Steel 18ga", "code": "S", "description": "Steel" },
+        { "label": "Steel 11ga", "code": "S", "description": "11ga Steel" },
+        { "label": "Steel 3/16\"", "code": "S", "description": "3/16\" Steel" }
+      ]
+    },
+    {
+      "id": "familyUnit",
+      "label": "Family Unit",
+      "options": [
+        { "label": "Shelf", "code": "S", "description": "Shelf" },
+        { "label": "Partition", "code": "P", "description": "Partition" },
+        { "label": "Drawer Cabinet", "code": "DC", "description": "Drawer Cabinet" }
+      ],
+      "typeable": true
+    }
+  ]
+}
